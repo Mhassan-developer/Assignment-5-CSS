@@ -1,0 +1,91 @@
+body{
+    background-color: rgb(33, 207, 178);
+}
+
+#login{
+    height: 400px;
+    width: 320px;
+    border: 2px solid rgb(68, 113, 135);
+    margin: 0 auto;
+    margin-top: 120px;
+    background-color: rgb(68, 113, 135);
+}
+
+#main-heading{
+    text-transform: capitalize;
+    text-align: center;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 0px;
+}
+
+#statement{
+    color: white;
+    text-align: center;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+input{
+    width: 90%;
+    margin-top: 30px;
+    margin-left: 10px;
+    padding-bottom: 10px;
+    background-color: rgb(68, 113, 135);
+    border: 0px;
+    border-bottom: 1px solid white;
+    color: white;
+}
+
+#password{
+    margin-top: 50px;
+}
+
+input::placeholder{
+    color: white; 
+}
+
+#register{
+    margin-top: 40px;
+    margin-left: 30px;
+    height: 50px;
+    width: 80%;
+    background-color: rgb(183, 220, 234);
+    border: 0px;
+    border-radius: 10px;
+}
+
+#question{
+    text-align: center;
+    color: white;
+    font-size: 15px;
+    margin-top: 25px;
+}
+
+#colored{
+    color: rgb(159, 196, 209);
+}
+
+input:hover{
+    border: 1px solid white;
+    background-color: #A4D4E3;
+    box-shadow: 0 0 12px rgb(183, 220, 234);
+}
+
+input:focus{
+    border: 0px;
+    border-bottom: 3px solid white;
+    font-weight: bolder;
+    outline: none;
+    color: white;
+}
+
+button:hover{
+    background-color: #A4D4E3;
+    box-shadow: 0 0 12px rgb(183, 220, 234);
+}
+
+#colored:hover{
+    text-decoration: underline white;
+    font-size: 17px;
+}
